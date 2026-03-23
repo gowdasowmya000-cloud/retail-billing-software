@@ -1,6 +1,6 @@
 # Retail Billing System
 
-##Description
+## Description
 
 Retail Billing System is a web-based application that helps manage products, generate bills, and handle customer transactions efficiently.
 
